@@ -1,0 +1,7 @@
+[core]
+	editor = \"C:\\Users\\PC\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\code\" --wait
+[safe]
+	directory = D:/
+[user]
+	name = Szymon Howorus
+	email = sah197552@gmail.com
